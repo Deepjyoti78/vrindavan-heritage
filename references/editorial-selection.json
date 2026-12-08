@@ -1,0 +1,128 @@
+[
+  {
+    "name": "tower-day",
+    "source": "Tower_Renders/share_img_new.jpg",
+    "derivative": "public/images/tower-day.webp",
+    "bytes": 105244
+  },
+  {
+    "name": "campus-day",
+    "source": "Tower_Renders/archi_small-img.jpg",
+    "derivative": "public/images/campus-day.webp",
+    "bytes": 161298
+  },
+  {
+    "name": "guest-exterior",
+    "source": "Accommodation/ban15.jpg",
+    "derivative": "public/images/guest-exterior.webp",
+    "bytes": 264446
+  },
+  {
+    "name": "guest-garden",
+    "source": "Accommodation/ban25.jpg",
+    "derivative": "public/images/guest-garden.webp",
+    "bytes": 214708
+  },
+  {
+    "name": "guest-room",
+    "source": "Accommodation/guest_img_5.jpg",
+    "derivative": "public/images/guest-room.webp",
+    "bytes": 12770
+  },
+  {
+    "name": "culture-dance",
+    "source": "Education/110.jpg",
+    "derivative": "public/images/culture-dance.webp",
+    "bytes": 131212
+  },
+  {
+    "name": "culture-learning",
+    "source": "Homepage/20250610_105354.jpg",
+    "derivative": "public/images/culture-learning.webp",
+    "bytes": 152112
+  },
+  {
+    "name": "culture-group",
+    "source": "Education/cul_g3.jpg",
+    "derivative": "public/images/culture-group.webp",
+    "bytes": 84626
+  },
+  {
+    "name": "braj-water",
+    "source": "Homepage/Hariyali_Teej.jpg",
+    "derivative": "public/images/braj-water.webp",
+    "bytes": 67390
+  },
+  {
+    "name": "landscape",
+    "source": "Biodiversity/18.jpg",
+    "derivative": "public/images/landscape.webp",
+    "bytes": 177814
+  },
+  {
+    "name": "forest",
+    "source": "Biodiversity/103.jpg",
+    "derivative": "public/images/forest.webp",
+    "bytes": 223642
+  },
+  {
+    "name": "butterfly",
+    "source": "Biodiversity/63.jpg",
+    "derivative": "public/images/butterfly.webp",
+    "bytes": 39960
+  },
+  {
+    "name": "grove",
+    "source": "Biodiversity/134.jpg",
+    "derivative": "public/images/grove.webp",
+    "bytes": 207062
+  },
+  {
+    "name": "prabhupada",
+    "source": "Architecture/prabhupada.png",
+    "derivative": "public/images/prabhupada.webp",
+    "bytes": 136110
+  },
+  {
+    "name": "tower-drawing",
+    "source": "Architectural_Drawings/holy-2.png",
+    "derivative": "public/images/tower-drawing.webp",
+    "bytes": 51552
+  },
+  {
+    "name": "concept-study",
+    "source": "Architecture/a161.jpg",
+    "derivative": "public/images/concept-study.webp",
+    "bytes": 11956
+  },
+  {
+    "name": "old-temple",
+    "source": "Milestones/i1.jpg",
+    "derivative": "public/images/old-temple.webp",
+    "bytes": 42118
+  },
+  {
+    "name": "temple-night",
+    "source": "Milestones/i6.jpg",
+    "derivative": "public/images/temple-night.webp",
+    "bytes": 34388
+  },
+  {
+    "name": "gita-books",
+    "source": "Homepage/braj-scriptures.jpg",
+    "derivative": "public/images/gita-books.webp",
+    "bytes": 42378
+  },
+  {
+    "name": "cow-care",
+    "source": "Homepage/gaushala.jpg",
+    "derivative": "public/images/cow-care.webp",
+    "bytes": 62112
+  },
+  {
+    "name": "community",
+    "source": "Homepage/community-empowerment.jpg",
+    "derivative": "public/images/community.webp",
+    "bytes": 56262
+  }
+]

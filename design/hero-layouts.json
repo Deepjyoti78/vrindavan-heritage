@@ -1,0 +1,400 @@
+{
+  "desktop": {
+    "crop": "43% 50%",
+    "height": 900,
+    "logo": {
+      "bottom": 103.4250030517578,
+      "height": 75.42500305175781,
+      "left": 687,
+      "right": 753,
+      "top": 28,
+      "width": 66,
+      "x": 687,
+      "y": 28
+    },
+    "menu": {
+      "bottom": 61,
+      "height": 8,
+      "left": 48,
+      "right": 73,
+      "top": 53,
+      "width": 25,
+      "x": 48,
+      "y": 53
+    },
+    "overflow": false,
+    "texts": [
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "letterSpacing": "1.8px",
+        "lineHeight": "14.4px",
+        "rect": {
+          "bottom": 64.19999980926514,
+          "height": 14.40000057220459,
+          "left": 89,
+          "right": 131.53750228881836,
+          "top": 49.79999923706055,
+          "width": 42.53750228881836,
+          "x": 89,
+          "y": 49.79999923706055
+        },
+        "selector": ".menu-toggle > span:last-child",
+        "text": "Menu",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "letterSpacing": "1.8px",
+        "lineHeight": "14.4px",
+        "rect": {
+          "bottom": 81,
+          "height": 48,
+          "left": 1324.7249755859375,
+          "right": 1391.9999771118164,
+          "top": 33,
+          "width": 67.2750015258789,
+          "x": 1324.7249755859375,
+          "y": 33
+        },
+        "selector": ".enquiry-toggle",
+        "text": "Enquire",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "12px",
+        "letterSpacing": "2.16px",
+        "lineHeight": "18px",
+        "rect": {
+          "bottom": 507.5375061035156,
+          "height": 18,
+          "left": 916.7999877929688,
+          "right": 1392,
+          "top": 489.5375061035156,
+          "width": 475.2000122070313,
+          "x": 916.7999877929688,
+          "y": 489.5375061035156
+        },
+        "selector": ".hero-location",
+        "text": "Vrindavan, India",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "\"Classic Roman\", \"Times New Roman\", serif",
+        "fontSize": "74.16px",
+        "letterSpacing": "-1.854px",
+        "lineHeight": "72.6768px",
+        "rect": {
+          "bottom": 605.2125396728516,
+          "height": 72.67500305175781,
+          "left": 916.7999877929688,
+          "right": 1392,
+          "top": 532.5375366210938,
+          "width": 475.2000122070313,
+          "x": 916.7999877929688,
+          "y": 532.5375366210938
+        },
+        "selector": "h1 > span:first-child",
+        "text": "Vrindavan",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "\"Classic Roman\", \"Times New Roman\", serif",
+        "fontSize": "74.16px",
+        "letterSpacing": "-1.854px",
+        "lineHeight": "72.6768px",
+        "rect": {
+          "bottom": 682.3250274658203,
+          "height": 72.67500305175781,
+          "left": 916.7999877929688,
+          "right": 1392,
+          "top": 609.6500244140625,
+          "width": 475.2000122070313,
+          "x": 916.7999877929688,
+          "y": 609.6500244140625
+        },
+        "selector": ".hero-name > span:first-child",
+        "text": "Heritage",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "\"Classic Roman\", \"Times New Roman\", serif",
+        "fontSize": "74.16px",
+        "letterSpacing": "-1.854px",
+        "lineHeight": "72.6768px",
+        "rect": {
+          "bottom": 755.0000152587891,
+          "height": 72.67500305175781,
+          "left": 916.7999877929688,
+          "right": 1392,
+          "top": 682.3250122070312,
+          "width": 475.2000122070313,
+          "x": 916.7999877929688,
+          "y": 682.3250122070312
+        },
+        "selector": ".hero-name > span:last-child",
+        "text": "Tower",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "letterSpacing": "1.65px",
+        "lineHeight": "13.2px",
+        "rect": {
+          "bottom": 851.6000242233276,
+          "height": 13.199999809265137,
+          "left": 48,
+          "right": 217.71250915527344,
+          "top": 838.4000244140625,
+          "width": 169.71250915527344,
+          "x": 48,
+          "y": 838.4000244140625
+        },
+        "selector": ".discover-control > span:first-child",
+        "text": "Discover the project",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "23px",
+        "letterSpacing": "1.65px",
+        "lineHeight": "27.6px",
+        "rect": {
+          "bottom": 860,
+          "height": 30,
+          "left": 245.71250915527344,
+          "right": 275.71250915527344,
+          "top": 830,
+          "width": 30,
+          "x": 245.71250915527344,
+          "y": 830
+        },
+        "selector": ".discover-mark",
+        "text": "+",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "11px",
+        "letterSpacing": "0.385px",
+        "lineHeight": "17.6px",
+        "rect": {
+          "bottom": 853.800012588501,
+          "height": 17.600000381469727,
+          "left": 1111.7249755859375,
+          "right": 1391.999969482422,
+          "top": 836.2000122070312,
+          "width": 280.2749938964844,
+          "x": 1111.7249755859375,
+          "y": 836.2000122070312
+        },
+        "selector": ".render-caption",
+        "text": "Architectural visualisation · Proposed development",
+        "textTransform": "none"
+      }
+    ],
+    "width": 1440
+  },
+  "mobile": {
+    "crop": "38% 50%",
+    "height": 844,
+    "logo": {
+      "bottom": 76,
+      "height": 56,
+      "left": 170.6999969482422,
+      "right": 219.6999969482422,
+      "top": 20,
+      "width": 49,
+      "x": 170.6999969482422,
+      "y": 20
+    },
+    "menu": {
+      "bottom": 49,
+      "height": 8,
+      "left": 24,
+      "right": 44,
+      "top": 41,
+      "width": 20,
+      "x": 24,
+      "y": 41
+    },
+    "overflow": false,
+    "texts": [
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "letterSpacing": "1px",
+        "lineHeight": "12px",
+        "rect": {
+          "bottom": 51,
+          "height": 12,
+          "left": 54,
+          "right": 87.45000076293945,
+          "top": 39,
+          "width": 33.45000076293945,
+          "x": 54,
+          "y": 39
+        },
+        "selector": ".menu-toggle > span:last-child",
+        "text": "Menu",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "letterSpacing": "1px",
+        "lineHeight": "12px",
+        "rect": {
+          "bottom": 69,
+          "height": 48,
+          "left": 313.8374938964844,
+          "right": 366.3999938964844,
+          "top": 21,
+          "width": 52.5625,
+          "x": 313.8374938964844,
+          "y": 21
+        },
+        "selector": ".enquiry-toggle",
+        "text": "Enquire",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "letterSpacing": "1.8px",
+        "lineHeight": "15px",
+        "rect": {
+          "bottom": 589.0499877929688,
+          "height": 15,
+          "left": 24,
+          "right": 366.3999938964844,
+          "top": 574.0499877929688,
+          "width": 342.3999938964844,
+          "x": 24,
+          "y": 574.0499877929688
+        },
+        "selector": ".hero-location",
+        "text": "Vrindavan, India",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "\"Classic Roman\", \"Times New Roman\", serif",
+        "fontSize": "39.04px",
+        "letterSpacing": "-0.7808px",
+        "lineHeight": "40.2112px",
+        "rect": {
+          "bottom": 647.2499885559082,
+          "height": 40.20000076293945,
+          "left": 24,
+          "right": 366.3999938964844,
+          "top": 607.0499877929688,
+          "width": 342.3999938964844,
+          "x": 24,
+          "y": 607.0499877929688
+        },
+        "selector": "h1 > span:first-child",
+        "text": "Vrindavan",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "\"Classic Roman\", \"Times New Roman\", serif",
+        "fontSize": "39.04px",
+        "letterSpacing": "-0.7808px",
+        "lineHeight": "40.2112px",
+        "rect": {
+          "bottom": 690.4000129699707,
+          "height": 43.20000076293945,
+          "left": 24,
+          "right": 209.8000030517578,
+          "top": 647.2000122070312,
+          "width": 185.8000030517578,
+          "x": 24,
+          "y": 647.2000122070312
+        },
+        "selector": ".hero-name > span:first-child",
+        "text": "Heritage",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "\"Classic Roman\", \"Times New Roman\", serif",
+        "fontSize": "39.04px",
+        "letterSpacing": "-0.7808px",
+        "lineHeight": "40.2112px",
+        "rect": {
+          "bottom": 690.4000129699707,
+          "height": 43.20000076293945,
+          "left": 218.0749969482422,
+          "right": 352.25,
+          "top": 647.2000122070312,
+          "width": 134.1750030517578,
+          "x": 218.0749969482422,
+          "y": 647.2000122070312
+        },
+        "selector": ".hero-name > span:last-child",
+        "text": "Tower",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "letterSpacing": "1px",
+        "lineHeight": "12px",
+        "rect": {
+          "bottom": 776,
+          "height": 12,
+          "left": 24,
+          "right": 168.28750610351562,
+          "top": 764,
+          "width": 144.28750610351562,
+          "x": 24,
+          "y": 764
+        },
+        "selector": ".discover-control > span:first-child",
+        "text": "Discover the project",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "23px",
+        "letterSpacing": "1px",
+        "lineHeight": "27.6px",
+        "rect": {
+          "bottom": 785,
+          "height": 30,
+          "left": 186.2875061035156,
+          "right": 216.2875061035156,
+          "top": 755,
+          "width": 30,
+          "x": 186.2875061035156,
+          "y": 755
+        },
+        "selector": ".discover-mark",
+        "text": "+",
+        "textTransform": "uppercase"
+      },
+      {
+        "fontFamily": "Arial, Helvetica, sans-serif",
+        "fontSize": "10px",
+        "letterSpacing": "0.1px",
+        "lineHeight": "16px",
+        "rect": {
+          "bottom": 820,
+          "height": 16,
+          "left": 24,
+          "right": 366.3999938964844,
+          "top": 804,
+          "width": 342.3999938964844,
+          "x": 24,
+          "y": 804
+        },
+        "selector": ".render-caption",
+        "text": "Architectural visualisation · Proposed development",
+        "textTransform": "none"
+      }
+    ],
+    "width": 390
+  }
+}

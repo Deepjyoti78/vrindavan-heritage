@@ -1,0 +1,92 @@
+[
+  {
+    "route": "/",
+    "height": 768,
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "route": "/architecture",
+    "height": 768,
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "route": "/hospitality",
+    "height": 768,
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "route": "/contact",
+    "height": 768,
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "route": "/gallery",
+    "height": 768,
+    "overflow": false,
+    "width": 1024
+  },
+  {
+    "route": "/",
+    "height": 1024,
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "route": "/architecture",
+    "height": 1024,
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "route": "/hospitality",
+    "height": 1024,
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "route": "/contact",
+    "height": 1024,
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "route": "/gallery",
+    "height": 1024,
+    "overflow": false,
+    "width": 768
+  },
+  {
+    "route": "/",
+    "height": 1080,
+    "overflow": false,
+    "width": 1920
+  },
+  {
+    "route": "/architecture",
+    "height": 1080,
+    "overflow": false,
+    "width": 1920
+  },
+  {
+    "route": "/hospitality",
+    "height": 1080,
+    "overflow": false,
+    "width": 1920
+  },
+  {
+    "route": "/contact",
+    "height": 1080,
+    "overflow": false,
+    "width": 1920
+  },
+  {
+    "route": "/gallery",
+    "height": 1080,
+    "overflow": false,
+    "width": 1920
+  }
+]
